@@ -68,4 +68,4 @@ db.transacciones.findOne()
 
 **Santiago Herrera Tafur**  
 Ingeniero de Sistemas | Máster en Big Data — Universidad Europea de Madrid  
-[GitHub](https://github.com/santyherrera12) · [Portafolio](https://santyherrera12.github.io/Portafolio)
+[LinkedIn](https://www.linkedin.com/in/santiago-herrera-tafur-463887161) · [GitHub](https://github.com/santyherrera12)
